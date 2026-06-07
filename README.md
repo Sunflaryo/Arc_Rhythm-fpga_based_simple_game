@@ -1,6 +1,7 @@
 # FPGA Rhythm Arcade
 
-An Arcaea-inspired rhythm game built for the Terasic DE2-115 FPGA board.
+ECE 385 final project: an Arcaea-inspired rhythm game built for the Terasic
+DE2-115 FPGA board.
 
 This project turns the FPGA into a small embedded multimedia game console: the
 player can move from an opening screen into song selection, play a synchronized
@@ -10,9 +11,9 @@ display.
 
 GitHub short description:
 
-> Playable DE2-115 FPGA rhythm game with Nios II control, custom Avalon-MM VGA
-> and audio peripherals, USB keyboard input, FAT32 SD-card assets, and
-> sample-accurate music/chart synchronization.
+> ECE 385 final project: a playable rhythm game on the Terasic DE2-115 FPGA
+> using Nios II, SystemVerilog Avalon-MM VGA/audio IP, USB HID input, FAT32
+> SD-card assets, and PCM music playback.
 
 The full course write-up is included as
 [Final_report_group20.pdf](Final_report_group20.pdf).
