@@ -1,0 +1,24 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Keep source-like project files stable across Windows/Linux checkouts.
+*.c text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.sv text eol=lf
+*.v text eol=lf
+*.sdc text eol=lf
+*.qpf text eol=lf
+*.qsf text eol=lf
+*.qsys text eol=lf
+*.sopcinfo text eol=lf
+*.qip text eol=lf
+*.tcl text eol=lf
+*.xml text eol=lf
+*.mk text eol=lf
+Makefile text eol=lf
+
+# Explicit binary artifacts that are intentionally tracked.
+*.pdf binary

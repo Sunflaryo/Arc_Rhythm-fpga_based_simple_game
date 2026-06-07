@@ -1,0 +1,47 @@
+	component storage_audio_test is
+		port (
+			acc_key_export            : in    std_logic                     := 'X';             -- export
+			audio_conduit_AUD_XCK     : out   std_logic;                                        -- AUD_XCK
+			audio_conduit_AUD_BCLK    : out   std_logic;                                        -- AUD_BCLK
+			audio_conduit_AUD_DACLRCK : out   std_logic;                                        -- AUD_DACLRCK
+			audio_conduit_AUD_DACDAT  : out   std_logic;                                        -- AUD_DACDAT
+			audio_conduit_I2C_SCLK    : out   std_logic;                                        -- I2C_SCLK
+			audio_conduit_I2C_SDAT    : inout std_logic                     := 'X';             -- I2C_SDAT
+			clk_clk                   : in    std_logic                     := 'X';             -- clk
+			led_wire_export           : out   std_logic_vector(7 downto 0);                     -- export
+			keycode_export            : out   std_logic_vector(7 downto 0);                     -- export
+			vga_conduit_VGA_R         : out   std_logic_vector(7 downto 0);                     -- VGA_R
+			vga_conduit_VGA_G         : out   std_logic_vector(7 downto 0);                     -- VGA_G
+			vga_conduit_VGA_B         : out   std_logic_vector(7 downto 0);                     -- VGA_B
+			vga_conduit_VGA_CLK       : out   std_logic;                                        -- VGA_CLK
+			vga_conduit_VGA_SYNC_N    : out   std_logic;                                        -- VGA_SYNC_N
+			vga_conduit_VGA_BLANK_N   : out   std_logic;                                        -- VGA_BLANK_N
+			vga_conduit_VGA_VS        : out   std_logic;                                        -- VGA_VS
+			vga_conduit_VGA_HS        : out   std_logic;                                        -- VGA_HS
+			otg_hpi_address_export    : out   std_logic_vector(1 downto 0);                     -- export
+			otg_hpi_cs_export         : out   std_logic;                                        -- export
+			otg_hpi_data_in_port      : in    std_logic_vector(15 downto 0) := (others => 'X'); -- in_port
+			otg_hpi_data_out_port     : out   std_logic_vector(15 downto 0);                    -- out_port
+			otg_hpi_r_export          : out   std_logic;                                        -- export
+			otg_hpi_reset_export      : out   std_logic;                                        -- export
+			otg_hpi_w_export          : out   std_logic;                                        -- export
+			reset_reset_n             : in    std_logic                     := 'X';             -- reset_n
+			reset_key_export          : in    std_logic                     := 'X';             -- export
+			sd_conduit_SD_CLK         : out   std_logic;                                        -- SD_CLK
+			sd_conduit_SD_CMD         : inout std_logic                     := 'X';             -- SD_CMD
+			sd_conduit_SD_DAT         : inout std_logic_vector(3 downto 0)  := (others => 'X'); -- SD_DAT
+			sd_conduit_SD_WP_N        : in    std_logic                     := 'X';             -- SD_WP_N
+			sdram_clk_clk             : out   std_logic;                                        -- clk
+			sdram_wire_addr           : out   std_logic_vector(12 downto 0);                    -- addr
+			sdram_wire_ba             : out   std_logic_vector(1 downto 0);                     -- ba
+			sdram_wire_cas_n          : out   std_logic;                                        -- cas_n
+			sdram_wire_cke            : out   std_logic;                                        -- cke
+			sdram_wire_cs_n           : out   std_logic;                                        -- cs_n
+			sdram_wire_dq             : inout std_logic_vector(31 downto 0) := (others => 'X'); -- dq
+			sdram_wire_dqm            : out   std_logic_vector(3 downto 0);                     -- dqm
+			sdram_wire_ras_n          : out   std_logic;                                        -- ras_n
+			sdram_wire_we_n           : out   std_logic;                                        -- we_n
+			switch_wire_export        : in    std_logic_vector(7 downto 0)  := (others => 'X')  -- export
+		);
+	end component storage_audio_test;
+

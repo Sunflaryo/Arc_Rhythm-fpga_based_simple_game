@@ -1,0 +1,69 @@
+# Quartus / Intel FPGA generated state
+.metadata/
+.qsys_edit/
+RemoteSystemsTempFiles/
+db/
+incremental_db/
+output_files/
+run_logs/
+
+# Quartus reports, logs, programming files, and workspaces
+*.asm.rpt
+*.fit.rpt
+*.flow.rpt
+*.map.rpt
+*.sta.rpt
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.jdi
+*.sld
+*.done
+*.qws
+*.cdf
+*.log
+*.err.log
+*.qmsg
+
+# Platform Designer generated reports/metadata not needed in source control
+storage_audio_test/*.html
+storage_audio_test/*.xml
+storage_audio_test/*_generation*.rpt
+storage_audio_test/synthesis/*.debuginfo
+storage_audio_test/synthesis/*.regmap
+
+# Nios II application and BSP build outputs
+software/**/obj/
+software/**/*.elf
+software/**/*.map
+software/**/*.objdump
+software/**/*.a
+software/**/.force_rebuild
+software/**/.force_rebuild_all
+software/**/.force_relink
+software/**/Debug/
+software/**/Release/
+software/storage_audio_test_bsp/HAL/
+software/storage_audio_test_bsp/drivers/
+software/storage_audio_test_bsp/summary.html
+software/storage_audio_test_bsp/memory.gdb
+
+# Generated SD-card asset mirrors
+tools/sd_assets*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local editor and OS noise
+*.tmp
+*.bak
+*.swp
+*~
+Thumbs.db
+desktop.ini
